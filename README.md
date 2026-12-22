@@ -1,5 +1,6 @@
 # Oneless-Sustainable-Application-
 ONELESS: Sustainable Clothing Application (Oct 2026 – Nov 2026)
+
 • Contributed to the requirements analysis, system design, and planning of an AI-
 powered sustainable clothing platform promoting reuse, repair, renting,
 borrowing, and second-hand purchases.
